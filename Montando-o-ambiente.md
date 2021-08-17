@@ -10,7 +10,7 @@ Ao executar o projeto a primeira vez:
 
    - Após instalar o Anaconda, executar , no terminal, o comando
 
-   ```shell
+   ```sh
    conda init
    ```
 
@@ -18,14 +18,14 @@ Ao executar o projeto a primeira vez:
 
    - É muito importante que o ambiente virtual seja salvo em uma pasta com um nome DIFERENTE de `.env`. Uma sugestção é `.venv`.
 
-    ```shell
+    ```sh
     conda create  -p .venv python=3.9.2
     conda activate ./.venv
     ```
 
 5. Instalar os pré-requisitos do projeto
 
-    ```shell
+    ```sh
     pip install -r requirements.txt
     ```
 
@@ -39,7 +39,7 @@ Ao executar o projeto a primeira vez:
 
 7. Executar os migrations
 
-   ```shell
+   ```sh
    python manage.py migrate
    ```
 
@@ -48,7 +48,7 @@ Ao executar o projeto a primeira vez:
    - Por padrão, sempre uso usuário `admin` e senha `123mudar`
    - Pode ser usado qualquer email
 
-   ``` shell
+   ```sh
    python manage.py createsuperuser
    ```
 
