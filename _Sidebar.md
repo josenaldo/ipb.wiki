@@ -1,4 +1,5 @@
 # Conteúdo
 
-1. [[Pré-requisitos|Pré-requisitos]]
-2. [[Montando o Ambiente|Montando-o-ambiente]]
+1. [[Pré-requisitos|pre-requisitos]]
+2. [[Montando o Ambiente|montando-o-ambiente]]
+3. [[Alterando o projeto|alterando-o-projeto]]
