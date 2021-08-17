@@ -8,15 +8,15 @@ Ao executar o projeto a primeira vez:
 
 3. Instalar Anaconda
 
-   - Após instalar o Anaconda, executar , no terminal, o comando
+    - Após instalar o Anaconda, executar , no terminal, o comando
 
-   ```sh
-   conda init
-   ```
+    ```sh
+    conda init
+    ```
 
 4. Criar e ativar ambiente virtual
 
-   - É muito importante que o ambiente virtual seja salvo em uma pasta com um nome DIFERENTE de `.env`. Uma sugestção é `.venv`.
+    - É muito importante que o ambiente virtual seja salvo em uma pasta com um nome DIFERENTE de `.env`. Uma sugestção é `.venv`.
 
     ```sh
     conda create  -p .venv python=3.9.2
@@ -31,7 +31,7 @@ Ao executar o projeto a primeira vez:
 
 6. Configurar o acesso ao banco de dados
 
-   - No arquivo `settings.py`, configurar a variável DATABASES['default']
+    - No arquivo `settings.py`, configurar a variável DATABASES['default']
 
     ```python
     DATABASES['default'] = dj_database_url.config(default='postgres://USER:PASS@HOST/DATABASE_NAME')
@@ -39,18 +39,18 @@ Ao executar o projeto a primeira vez:
 
 7. Executar os migrations
 
-   ```sh
-   python manage.py migrate
-   ```
+    ```sh
+    python manage.py migrate
+    ```
 
 8. Criar super usuário
 
-   - Por padrão, sempre uso usuário `admin` e senha `123mudar`
-   - Pode ser usado qualquer email
+    - Por padrão, sempre uso usuário `admin` e senha `123mudar`
+    - Pode ser usado qualquer email
 
-   ```sh
-   python manage.py createsuperuser
-   ```
+    ```sh
+    python manage.py createsuperuser
+    ```
 
 9. Executar o projeto pela primeira vez, conforme descrito no item 'Executar o projeto localmente'
 
